@@ -24,3 +24,7 @@ update mysql.user set password=password('123qwe') , host = '%' where user='root'
            
 首次登陆修改密码           
 alter set password = password('1234566');
+
+
+ show variables like '%show_compatibility_56%';     
+set global show_compatibility_56=on;        
