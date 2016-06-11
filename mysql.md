@@ -42,4 +42,10 @@ alter set password = password('1234566');
 
 
  show variables like '%show_compatibility_56%';     
-set global show_compatibility_56=on;        
+set global show_compatibility_56=on;          
+
+
+mysql -u root -p      
+> CREATE USER 'tutorialuser'@'localhost' IDENTIFIED BY 'tutorialmy5ql';        
+> GRANT ALL PRIVILEGES ON *.* TO 'tutorialuser'@'localhost';         
+> FLUSH PRIVILEGES;          
